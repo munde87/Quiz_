@@ -7,11 +7,11 @@ async function register() {
     password: password.value
   };
 
-  const res = await fetch("http://localhost:5000/api/auth/register", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data)
-  });
+ const res = await fetch("https://deploy-mern-app-1-api.vercel.app/api/auth/register", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify(data)
+});
 
   const result = await res.json();
   alert(result.message);
@@ -28,11 +28,12 @@ async function login() {
     password: loginPassword.value
   };
 
-  const res = await fetch("http://localhost:5000/api/auth/login", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data)
-  });
+const res = await fetch("https://deploy-mern-app-1-api.vercel.app/api/auth/login", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify(data)
+});
+
 
   const result = await res.json();
 
